@@ -1,0 +1,42 @@
+{
+  "titulo": "cacabug-pc (4)",
+  "arquivo": "index.html",
+  "itens": [
+    {
+      "path": "app/ferramentas/ai-studio/index.html",
+      "nome": "AI Studio PC",
+      "desc": "",
+      "on": false,
+      "icone": "app/ferramentas/ai-studio/icons/icon-192.png",
+      "emoji": "💼"
+    },
+    {
+      "path": "app/ferramentas/meu-chat/index.html",
+      "nome": "Meu Chat",
+      "desc": "",
+      "on": false,
+      "icone": "app/ferramentas/meu-chat/icons/icon-192.png",
+      "emoji": "💬"
+    },
+    {
+      "path": "app/index.html",
+      "nome": "Caça-Bug",
+      "desc": "",
+      "on": true,
+      "icone": "app/icons/icon-192.png",
+      "emoji": "🌟"
+    },
+    {
+      "path": "electron/navegador.html",
+      "nome": "🌐 Navegador — Mini SK",
+      "desc": "",
+      "on": false,
+      "icone": "",
+      "emoji": "🎤"
+    }
+  ],
+  "sub": "",
+  "logo": "",
+  "tema": "dourado",
+  "links": []
+}
